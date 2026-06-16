@@ -1,0 +1,18 @@
+# Local/generated files
+.DS_Store
+*.tmp
+*.log
+
+# Python/tooling
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Research artifacts
+papers/
+pdfs/
+notes/private/
+experiments/
+results/
+
